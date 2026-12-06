@@ -1,0 +1,11 @@
+{
+  "name": "JorVoice - كلية الحصن الجامعية",
+  "short_name": "JorVoice",
+  "description": "مساعد صوتي للأسئلة الشائعة في كلية الحصن الجامعية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#0284c7",
+  "lang": "ar",
+  "dir": "rtl"
+}
