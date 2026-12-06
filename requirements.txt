@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+gTTS
+pydantic
+python-multipart
