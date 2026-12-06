@@ -36,7 +36,11 @@ async def ask_question(req: QuestionRequest):
 
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
-
 @app.get("/")
 async def serve_home():
-    return HTMLResponse(open("static/index.html", encoding="utf-8").read())
+  from pathlib import Path
+
+  BASE_DIR = Path(__file__).resolve().parent
+  return HTMLResponse(
+      (BASE_DIR / "static" / "index.html").read_text(encoding="utf-8")
+  )
