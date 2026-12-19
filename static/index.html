@@ -160,10 +160,34 @@
   margin-top: 12px;
   border-radius: 14px;
 }
+    .brand-frame {
+  width: 84px;
+  height: 84px;
+  margin: 0 auto 10px;
+  padding: 5px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #f1d77e, #b68d22 55%, #0B2545);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.5), 0 0 18px rgba(212, 175, 55, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.brand-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  background: #ffffff;
+}
   </style>
 </head>
 <body>
   <div class="card">
+    <div class="brand-frame">
+      <img src="/static/bau-logo.png" alt="شعار جامعة البلقاء التطبيقية" onerror="this.parentElement.style.display='none'" />
+    </div>
   <span class="badge">كلية الحصن الجامعية • دليل صوتي</span>
   <h1>دليل كلية الحصن الجامعية (JorVoice)</h1>
   <p class="sub">اسأل عن الكليات، المباني، المكاتب، أو خدمات الجامعة</p>
